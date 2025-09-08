@@ -47,6 +47,11 @@ python src/credit_fraud/preprocess.py --input data/raw.csv --output data/process
 2. Train a Model
 bash
 Copy code
+
+# gitignore files 
+1. Data- https://drive.google.com/drive/folders/1Q28mVJValSG4DUFBnDbO688_5CNvg-Ie?usp=drive_link
+2. Models- https://drive.google.com/drive/folders/1IWhBIMcs-P4OXeXo_79PaEO8bdx5XYnE?usp=drive_link
+
 # Random Forest
 python src/credit_fraud/train.py --model rf
 
@@ -104,3 +109,4 @@ Add deep learning models (LSTM/Autoencoders)
 Improve handling of imbalanced datasets
 
 Deploy app on Streamlit Cloud / Heroku
+
